@@ -1,0 +1,30 @@
+{
+  "name": "claude-estagiario",
+  "version": "1.0.0",
+  "description": "Instala um subagente do Claude Code que usa Haiku para tarefas simples",
+  "bin": {
+    "claude-estagiario": "bin/cli.js"
+  },
+  "files": [
+    "bin",
+    "agents"
+  ],
+  "engines": {
+    "node": ">=18.3"
+  },
+  "keywords": [
+    "claude",
+    "claude-code",
+    "subagent",
+    "haiku"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ThallyssonKlein/claude-estagiario.git"
+  },
+  "homepage": "https://github.com/ThallyssonKlein/claude-estagiario#readme",
+  "bugs": {
+    "url": "https://github.com/ThallyssonKlein/claude-estagiario/issues"
+  }
+}
